@@ -1,0 +1,6 @@
+{
+  "name": "Kino Dunyosi — Uzkino.net",
+  "description": "Zamonaviy Netflix uslubidagi Kino Dunyosi (Uzkino.net) onlayn kinoteatr va Telegram Web App ilovasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
